@@ -63,7 +63,7 @@ footer{background:#123c2d;color:#d9e9df;text-align:center;padding:16px;font-size
 <p class="lead">With proper collection, treatment, and controlled processing, organic waste can be turned into biogas. Explore the science, sanitation benefits, and safety considerations.</p></section>
 <section class="topic-area wrap" id="topics"><div class="kicker">Choose a topic</div><h2>Explore the story</h2><p class="hint">Tap a card to open its details, or swipe through the detail frame.</p>
 <div class="topic-grid">
-<article class="card"><div class="emoji">POOP</div><h3>1. What is biogas?</h3><p>Learn what biogas is and why organic waste can be an energy resource.</p><button data-topic="0">View details →</button></article>
+<article class="card"><div class="emoji">💩</div><h3>1. What is biogas?</h3><p>Learn what biogas is and why organic waste can be an energy resource.</p><button data-topic="0">View details →</button></article>
 <article class="card"><div class="emoji">🦠</div><h3>2. The science behind it</h3><p>Meet the microorganisms that break down organic matter without oxygen.</p><button data-topic="1">View details →</button></article>
 <article class="card"><div class="emoji">💡</div><h3>3. From gas to electricity</h3><p>Understand how biogas can be used for useful energy.</p><button data-topic="2">View details →</button></article>
 <article class="card"><div class="emoji">🌱</div><h3>4. Environmental benefits</h3><p>Explore how waste treatment can support cleaner communities.</p><button data-topic="3">View details →</button></article>
@@ -135,17 +135,4 @@ $("nav").querySelectorAll("a").forEach(a=>a.onclick=()=>$("nav").classList.remov
 const key="ralphSanitaryAdvocacyLinks";
 function loadLinks(){let arr=[];try{arr=JSON.parse(localStorage.getItem(key)||"[]")}catch(e){}$("customLinks").innerHTML="";arr.forEach(item=>{let a=document.createElement("a");a.className="resource";a.href=item.url;a.target="_blank";a.rel="noopener";a.textContent=item.name;let s=document.createElement("small");s.textContent=item.url;a.appendChild(s);$("customLinks").appendChild(a)})}
 $("linkForm").onsubmit=e=>{e.preventDefault();let name=$("linkName").value.trim(),url=$("linkUrl").value.trim();try{let u=new URL(url);if(!["https:","http:"].includes(u.protocol))throw 0;url=u.href}catch(err){alert("Enter a valid URL beginning with https://");return}let arr=[];try{arr=JSON.parse(localStorage.getItem(key)||"[]")}catch(err){}arr.push({name,url});localStorage.setItem(key,JSON.stringify(arr));e.target.reset();loadLinks()};
-loadLinks();
-</script>
-</body></html>'''
-out = Path("/mnt/data/poop_to_power_advocacy.html")
-out.write_text(html, encoding="utf-8")
-print(f"Created {out} ({out.stat().st_size:,} bytes).")
-
-  </h1>
-</body>
-</html>
- 
-  </h1>
-</body>
-</html>
+loadLinks():
