@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title></title>
+</head>
+<body>
+  <h1>
+   <!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>site</title>
+</head>
+<body>
+  <h1>
+    from pathlib import Path
+
+html = r'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174d3b">
+<title>The Fart That Powered a Light Bulb | Solamillo, Ralph Laurence M.| BSSE 2ND YR</title>
+<style>
+:root{--g:#174d3b;--g2:#286b50;--mint:#e8f3eb;--bg:#f5f8f4;--ink:#20352c;--muted:#68766e;--line:#dce7df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Verdana,Verdana}
+a{color:var(--g2)}button,input{font:inherit}.wrap{width:min(1100px,calc(100% - 32px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-weight:900;color:var(--g);text-decoration:none;font-size:1.15rem}
+nav{display:flex;gap:22px}nav a{text-decoration:none;color:#42554a;font-weight:600;font-size:.92rem}
+.menu{display:none;padding:8px 12px;background:white;border:1px solid var(--line);border-radius:8px;color:var(--g)}
+.hero{background:linear-gradient(120deg,rgba(19,75,53,.96),rgba(39,109,78,.86));color:white;padding:75px 0}
+.eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:#bfe0c3}
+h1{font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.05;letter-spacing:-1.8px;margin:18px 0}
+.hero p{max-width:760px;color:#e2eee5;font-size:1.08rem}
+.btn{display:inline-block;background:#c5e1b7;color:#183d2e;text-decoration:none;padding:11px 17px;border-radius:8px;font-weight:800;margin:12px 8px 0 0}
+.btn.alt{background:transparent;border:1px solid #d4e7d8;color:white}
+.intro{text-align:center;padding:54px 0 30px}.kicker{color:var(--g2);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.76rem}
+h2{color:var(--g);font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.2;margin:8px 0 12px}.lead{max-width:760px;margin:auto;color:var(--muted)}
+.topic-area{padding:24px 0 55px}.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card,.panel,.detail,.video-box{background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 10px 28px #174d3b0d}
+.card{padding:20px;display:flex;flex-direction:column;min-height:215px}.emoji{font-size:1.8rem}.card h3{color:var(--g);margin:8px 0 4px}.card p{color:var(--muted);margin:0 0 15px;font-size:.92rem}
+.card button,.action{align-self:flex-start;margin-top:auto;background:var(--mint);border:0;color:var(--g);font-weight:800;padding:9px 13px;border-radius:8px;cursor:pointer}
+.detail{overflow:hidden;margin:0 0 65px}.detail-head{padding:20px 24px;background:var(--mint);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.detail-head h2{font-size:1.5rem;margin:0}.detail-body{padding:24px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px}
+.detail-body h3{color:var(--g);margin:0 0 8px}.detail-body p,.detail-body li{color:#58675f}
+.fact{background:#f2f8f2;border-left:4px solid var(--g2);padding:17px;border-radius:9px}.fact strong{color:var(--g)}
+.controls{display:flex;justify-content:space-between;align-items:center;padding:0 24px 22px;gap:10px}
+.controls button{background:var(--g);color:white;border:0;border-radius:8px;padding:9px 14px;font-weight:700}.controls button:disabled{opacity:.35}
+.dots{display:flex;gap:7px}.dot{width:8px;height:8px;padding:0!important;border-radius:20px!important;background:#c7d8cc!important}.dot.active{width:23px;background:var(--g2)!important}
+.video-section{padding:0 0 65px}.video-box{padding:24px;margin-top:16px}.video-wrapper{position:relative;width:100%;aspect-ratio:16/9;background:#123c2d;border-radius:10px;overflow:hidden}.video-wrapper video,.video-wrapper iframe{width:100%;height:100%;border:0;display:block}
+.resources{background:#edf5ee;padding:55px 0}.columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.panel{padding:21px}.panel h3{color:var(--g);margin:0 0 12px}.resource{display:block;text-decoration:none;color:var(--g);background:#f4f8f4;border-radius:8px;padding:12px;margin:9px 0;font-weight:700;overflow-wrap:anywhere}
+.resource small{display:block;color:var(--muted);font-weight:400}
+label{display:block;color:var(--g);font-size:.85rem;font-weight:700;margin:10px 0 5px}
+input{width:100%;padding:11px;border:1px solid #cbd9cf;border-radius:8px}
+.add{background:var(--g);color:white;border:0;border-radius:8px;padding:11px 14px;font-weight:800;margin-top:12px}
+.hint{font-size:.8rem;color:var(--muted)}
+.about{padding:55px 0}.about-box{background:var(--g);color:white;border-radius:16px;padding:27px}.about-box h2{color:white}.about-box p{color:#e1eee5}
+.credit{padding:20px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}.credit-inner{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer{background:#123c2d;color:#d9e9df;text-align:center;padding:16px;font-size:.82rem}
+@media(max-width:780px){.topic-grid{grid-template-columns:repeat(2,1fr)}.detail-body{grid-template-columns:1fr}nav{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 22px;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}}
+@media(max-width:520px){.topic-grid,.columns{grid-template-columns:1fr}.wrap{width:calc(100% - 24px)}.detail-head{align-items:flex-start;flex-direction:column}.controls{padding:0 15px 18px}.hero{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#home">SANITARY ENGINEERING • ADVOCACY</a>
+<nav id="nav"><a href="#home">Home</a><a href="#topics">Topics</a><a href="#details">Explore</a><a href="#video">Video</a><a href="#references">References</a><a href="#about">About</a></nav>
+<button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<span class="eyebrow">Sanitary Engineering • Waste-to-Energy</span>
+<h1>The Fart That Powered a Light Bulb:<br>How Poop Can Literally Light Your House</h1>
+<p>What if waste could become a useful source of energy? Discover how organic waste can be treated to produce biogas, support sanitation, and help power communities.</p>
+<a class="btn" href="#topics">Explore the topics ↓</a><a class="btn alt" href="#references">View reference links</a>
+</div></section>
+<section class="intro wrap"><div class="kicker">From waste to resource</div><h2>Waste is not always the end of the story.</h2>
+<p class="lead">With proper collection, treatment, and controlled processing, organic waste can be turned into biogas. Explore the science, sanitation benefits, and safety considerations.</p></section>
+<section class="topic-area wrap" id="topics"><div class="kicker">Choose a topic</div><h2>Explore the story</h2><p class="hint">Tap a card to open its details, or swipe through the detail frame.</p>
+<div class="topic-grid">
+<article class="card"><div class="emoji">POOP</div><h3>1. What is biogas?</h3><p>Learn what biogas is and why organic waste can be an energy resource.</p><button data-topic="0">View details →</button></article>
+<article class="card"><div class="emoji">🦠</div><h3>2. The science behind it</h3><p>Meet the microorganisms that break down organic matter without oxygen.</p><button data-topic="1">View details →</button></article>
+<article class="card"><div class="emoji">💡</div><h3>3. From gas to electricity</h3><p>Understand how biogas can be used for useful energy.</p><button data-topic="2">View details →</button></article>
+<article class="card"><div class="emoji">🌱</div><h3>4. Environmental benefits</h3><p>Explore how waste treatment can support cleaner communities.</p><button data-topic="3">View details →</button></article>
+<article class="card"><div class="emoji">🚰</div><h3>5. Sanitation matters</h3><p>See why safe collection and treatment are essential to public health.</p><button data-topic="4">View details →</button></article>
+<article class="card"><div class="emoji">⚠️</div><h3>6. Safety first</h3><p>Learn why biogas systems need trained operators and safeguards.</p><button data-topic="5">View details →</button></article>
+</div></section>
+<section class="wrap" id="details"><div class="detail" tabindex="0" aria-label="Swipe or use buttons to browse topic details">
+<div class="detail-head"><div><div class="kicker">Topic details</div><h2 id="title">1. What is biogas?</h2></div><span id="count" class="hint">Topic 1 of 6</span></div>
+<div class="detail-body"><div><h3 id="heading">A gas made from organic waste</h3><p id="text">Biogas is a mixture of gases produced when microorganisms break down biodegradable materials, such as animal manure, food scraps, and sewage sludge, in an oxygen-free environment.</p><ul id="points"><li>It mainly contains methane and carbon dioxide.</li><li>Its quality depends on the waste and treatment conditions.</li><li>It can be a useful resource when managed properly.</li></ul></div>
+<aside class="fact"><strong>Sanitary engineering connection</strong><p id="fact">Sanitary engineers help plan systems that safely collect, treat, and manage waste while protecting people and the environment.</p></aside></div>
+<div class="controls"><button id="prev" disabled>← Previous</button><div class="dots" id="dots"></div><button id="next">Next →</button></div>
+</div></section>
+<section class="video-section wrap" id="video">
+  <div class="kicker">Watch & learn</div>
+  <h2>Biogas Advocacy Video</h2>
+  <div class="video-box">
+    <div class="video-wrapper">
+      <video controls preload="metadata">
+        <source src="lv_0_20261222161137.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <!-- Or use YouTube instead:
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+      -->
+    </div>
+  </div>
+</section>
+<section class="resources" id="references"><div class="wrap"><div class="kicker">Learn more</div><h2>Reference links & useful resources</h2>
+<p class="hint">Open the sample sources or add your own research links in the second column.</p>
+<div class="columns">
+<div class="panel"><h3>Suggested reference websites</h3>
+<a class="resource" href="https://www.epa.gov/agstar" target="_blank" rel="noopener">U.S. EPA — AgSTAR<small>Information about anaerobic digestion and biogas recovery.</small></a>
+<a class="resource" href="https://www.iea.org/energy-system/low-emission-fuels/biogases" target="_blank" rel="noopener">International Energy Agency — Biogases<small>Background on biogas and biomethane.</small></a>
+<a class="resource" href="https://www.susana.org/" target="_blank" rel="noopener">SuSanA — Sustainable Sanitation Alliance<small>Resources about sustainable sanitation.</small></a>
+</div>
+<div class="panel"><h3>Add your own hyperlink</h3>
+<form id="linkForm"><label for="linkName">Website or reference title</label><input id="linkName" type="text" placeholder="e.g. Biogas research article" required>
+<label for="linkUrl">Paste the URL</label><input id="linkUrl" type="url" placeholder="https://example.com" required>
+<button class="add" type="submit">＋ Add hyperlink</button></form>
+<p class="hint">Your links are saved in this browser on this device.</p><div id="customLinks"></div>
+</div></div></div></section>p class="hint">Your links are saved in this browser on this device.</p><div id="customLinks"></div>
+</div></div></div></section>
+<section class="about wrap" id="about"><div class="about-box"><div class="eyebrow">Our advocacy</div><h2>Turning a sanitation challenge into an opportunity</h2>
+<p>Waste-to-energy is not a replacement for proper sanitation. It is one possible part of integrated waste management. Safe collection, treatment, maintenance, pollution prevention, and responsible handling of by-products must always come first.</p>
+<p><strong>Safety note:</strong> Biogas can be flammable and may contain harmful contaminants. Real systems must be designed, operated, and maintained by qualified professionals. This webpage is for educational awareness, not a construction guide.</p>
+</div></section>
+</main>
+<div class="credit"><div class="wrap credit-inner"><span>Webpage by <strong>Solamillo, Ralph Laurence M.</strong></span><span><strong>BSSE 2</strong> • Sanitary Engineering</span></div></div>
+<footer>Clean sanitation • Responsible resource recovery • A healthier future</footer>
+<script>
+const topics=[
+["1. What is biogas?","A gas made from organic waste","Biogas is a mixture of gases produced when microorganisms break down biodegradable materials, such as animal manure, food scraps, and sewage sludge, in an oxygen-free environment.",["It mainly contains methane and carbon dioxide.","Its quality depends on the waste and treatment conditions.","It can be a useful resource when managed properly."],"Sanitary engineers help plan systems that safely collect, treat, and manage waste while protecting people and the environment."],
+["2. The science behind it","Anaerobic digestion: nature at work","Anaerobic digestion is a biological treatment process. Different groups of microorganisms break down organic matter in an environment without oxygen, producing biogas and a remaining digestate.",["The process takes place in a controlled treatment system.","Microorganisms convert organic matter into simpler compounds and gases.","The process requires monitoring and suitable operating conditions."],"Anaerobic digestion can be part of wastewater-sludge and organic-waste management."],
+["3. From gas to electricity","How biogas can provide useful energy","After collection and appropriate treatment, biogas can be used as a fuel in compatible equipment. A biogas engine-generator can convert the energy in the gas into electricity; other systems may use it for heat.",["Gas quality requirements depend on the equipment.","Electricity generation requires properly designed and maintained equipment.","Energy recovery must never compromise safe waste treatment."],"Captured biogas can fuel a suitable generator that supplies electricity to compatible loads."],
+["4. Environmental benefits","Recovering resources and reducing impacts","A well-managed anaerobic digestion system can capture methane that might otherwise escape from decomposing organic waste and recover some of its energy.",["Can support better management of biodegradable waste.","Can provide renewable energy when properly operated.","Digestate still needs appropriate treatment and responsible management."],"Benefits depend on good design, leak prevention, emissions control, and proper management of all outputs."],
+["5. Sanitation matters","Public health comes first","Human waste and wastewater can contain disease-causing microorganisms and other contaminants. Biogas recovery is only one step within a complete sanitation chain.",["Prevent untreated waste from reaching people, soil, and waterways.","Use appropriate treatment barriers and monitoring.","Handle treated by-products according to health and environmental standards."],"Sanitation systems protect communities when every stage—from containment to treatment and final management—is safe."],
+["6. Safety first","Biogas systems need professional safeguards","Biogas commonly contains methane, which is flammable, and may contain hydrogen sulfide and other contaminants. Enclosed spaces can also present serious hazards.",["Systems need professional design, gas monitoring, ventilation, and maintenance.","Keep ignition sources away from designated gas-handling areas.","Follow engineering, occupational-safety, and environmental requirements."],"A safe project requires qualified engineers, trained operators, inspections, emergency planning, and compliance with regulations."]
+];
+let index=0;
+const $=id=>document.getElementById(id);
+function render(){let t=topics[index];$("title").textContent=t[0];$("heading").textContent=t[1];$("text").textContent=t[2];$("fact").textContent=t[4];$("count").textContent=`Topic ${index+1} of ${topics.length}`;$("points").innerHTML="";t[3].forEach(x=>{let li=document.createElement("li");li.textContent=x;$("points").appendChild(li)});$("dots").innerHTML="";topics.forEach((_,i)=>{let b=document.createElement("button");b.className="dot"+(i===index?" active":"");b.setAttribute("aria-label","Show topic "+(i+1));b.onclick=()=>{index=i;render()};$("dots").appendChild(b)});$("prev").disabled=index===0;$("next").disabled=index===topics.length-1}
+function openTopic(i){index=i;render();$("details").scrollIntoView({behavior:"smooth"})}
+document.querySelectorAll("[data-topic]").forEach(b=>b.onclick=()=>openTopic(+b.dataset.topic));
+$("prev").onclick=()=>{if(index>0){index--;render()}};$("next").onclick=()=>{if(index<topics.length-1){index++;render()}};render();
+let startX=0;document.querySelector(".detail").addEventListener("touchstart",e=>startX=e.changedTouches[0].screenX,{passive:true});
+document.querySelector(".detail").addEventListener("touchend",e=>{let dx=e.changedTouches[0].screenX-startX;if(Math.abs(dx)>50){if(dx<0&&index<5)index++;if(dx>0&&index>0)index--;render()}},{passive:true});
+$("menu").onclick=()=>{let opened=$("nav").classList.toggle("open");$("menu").setAttribute("aria-expanded",opened)};
+$("nav").querySelectorAll("a").forEach(a=>a.onclick=()=>$("nav").classList.remove("open"));
+const key="ralphSanitaryAdvocacyLinks";
+function loadLinks(){let arr=[];try{arr=JSON.parse(localStorage.getItem(key)||"[]")}catch(e){}$("customLinks").innerHTML="";arr.forEach(item=>{let a=document.createElement("a");a.className="resource";a.href=item.url;a.target="_blank";a.rel="noopener";a.textContent=item.name;let s=document.createElement("small");s.textContent=item.url;a.appendChild(s);$("customLinks").appendChild(a)})}
+$("linkForm").onsubmit=e=>{e.preventDefault();let name=$("linkName").value.trim(),url=$("linkUrl").value.trim();try{let u=new URL(url);if(!["https:","http:"].includes(u.protocol))throw 0;url=u.href}catch(err){alert("Enter a valid URL beginning with https://");return}let arr=[];try{arr=JSON.parse(localStorage.getItem(key)||"[]")}catch(err){}arr.push({name,url});localStorage.setItem(key,JSON.stringify(arr));e.target.reset();loadLinks()};
+loadLinks();
+</script>
+</body></html>'''
+out = Path("/mnt/data/poop_to_power_advocacy.html")
+out.write_text(html, encoding="utf-8")
+print(f"Created {out} ({out.stat().st_size:,} bytes).")
+
+  </h1>
+</body>
+</html>
+ 
+  </h1>
+</body>
+</html>
